@@ -1,0 +1,22 @@
+body{
+    background-color:pink;
+    height: 100vh;
+    color: black;
+    font-size: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.coder span{
+    transition:all .3s linear ;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.coder span:hover{
+    transform: translateY(-10px) rotate(-20deg) scale(1.3);
+    color: rgb(146, 31, 127);
+    font: bold;
+    
+}
